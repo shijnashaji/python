@@ -1,0 +1,27 @@
+student={"anu":85,"ravi":90,"minu":75,"sara":88,"tom":94}
+print("Original Dictionary:",student)
+x=student.get("sara")
+print("value of the key Sara:",x)
+student["kiran"]=80
+print(student)
+student.update({"minu":82})
+print("after updating minu's mark:",student)
+student.pop("tom")
+print("After delete tom:",student)
+x=student.keys()
+print("Display the names of all students:",x)
+x=student.keys()
+print(x)
+x=student.values()
+print(x)
+x=sorted(student)
+print("after the sorting keys:",x)
+x=sorted(student.values())
+print("after the sorting values:",x)
+highest=max(student)
+print("Highest mark:",highest)
+stud={"anusha":85,"navin":70,"libin":75}
+print("New dictioinary",stud)
+student.update(stud)
+print("After merge the two dictionaries:",student)
+
